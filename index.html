@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gráfico de Población</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>— Gráfico de población —</h1>
+    <p class="meta">Ingresa los valores y actualiza el gráfico.</p>
+
+    <form id="dataForm" autocomplete="off">
+      <div>
+        <label for="hombres">Hombres</label>
+        <input id="hombres" type="number" placeholder="Ingresa un número" min="1">
+      </div>
+      <div>
+        <label for="mujeres">Mujeres</label>
+        <input id="mujeres" type="number" placeholder="Ingresa un número" min="1">
+      </div>
+      <div>
+        <label for="ninos">Niños (0-14 años)</label>
+        <input id="ninos" type="number" placeholder="Ingresa un número" min="1">
+      </div>
+      <div>
+        <label for="envejecientes">Envejecientes (65+)</label>
+        <input id="envejecientes" type="number" placeholder="Ingresa un número" min="1">
+      </div>
+
+      <div class="full">
+        <label for="chartType">Tipo de gráfico</label>
+        <select id="chartType">
+          <option value="bar">Barras</option>
+          <option value="pie">Pastel</option>
+          <option value="doughnut">Dona</option>
+          <option value="polarArea">Polar</option>
+        </select>
+      </div>
+
+      <div class="full controls">
+        <button id="updateBtn" type="button">Actualizar gráfico</button>
+        <button id="resetBtn" type="button">Restablecer</button>
+      </div>
+    </form>
+
+    <div class="chart-wrap">
+      <canvas id="populationChart" height="150"></canvas>
+    </div>
+
+    <p class="meta">Librería: Chart.js</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
